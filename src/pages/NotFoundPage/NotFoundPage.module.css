@@ -1,0 +1,15 @@
+.root {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 32px;
+    min-height: 100dvh;
+    text-align: center;
+}
+
+.link {
+    color: inherit;
+    text-decoration: none;
+}
