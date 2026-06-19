@@ -1,0 +1,150 @@
+.root {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    max-width: 920px;
+    margin: 0 auto;
+}
+
+.center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 240px;
+}
+
+.topBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.patientCard {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 24px;
+}
+
+.patientHeader {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.patientHeaderMeta {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.detailsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px 32px;
+    margin: 0;
+    padding: 0;
+}
+
+.detailItem {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.detailLabel {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0;
+    font-size: 13px;
+    color: var(--g-color-text-secondary);
+}
+
+.detailValue {
+    margin: 0;
+    font-size: 15px;
+    color: var(--g-color-text-primary);
+}
+
+.allergyIcon {
+    color: var(--g-color-text-warning);
+}
+
+.appointmentInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px 20px;
+}
+
+.appointmentInfoRow {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--g-color-text-primary);
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.historyList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.historyCard {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 16px 20px;
+}
+
+.historyHeader {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.historyRow {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    color: var(--g-color-text-primary);
+}
+
+.conclusionForm {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 540px) {
+    .topBar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .actions {
+        justify-content: stretch;
+    }
+
+    .actions > * {
+        flex: 1;
+    }
+}

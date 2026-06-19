@@ -1,0 +1,20 @@
+.content {
+    width: 100%;
+    min-height: 100%;
+    padding: 24px 32px;
+    overflow-y: auto;
+}
+
+.roleRow {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 6px;
+    --_--item-action-color: var(--g-color-base-float);
+}
+
+@media (max-width: 768px) {
+    .content {
+        padding: 16px;
+    }
+}

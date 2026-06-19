@@ -1,0 +1,106 @@
+.root {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+}
+
+.table {
+    width: 100%;
+}
+
+.table table {
+    width: 100%;
+}
+
+.doctorCell {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.rowActions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.reasonCell {
+    max-width: 320px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 240px;
+}
+
+.dialog {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 24px;
+    width: min(560px, 92vw);
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.patientBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px 18px;
+    border-radius: 10px;
+    background: var(--g-color-base-generic);
+}
+
+.patientGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+}
+
+.patientItem {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin: 0;
+}
+
+.patientItem dt {
+    margin: 0;
+    color: var(--g-color-text-secondary);
+    font-size: 12px;
+}
+
+.patientItem dd {
+    margin: 0;
+    font-size: 14px;
+}
+
+.editHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.dialogActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}

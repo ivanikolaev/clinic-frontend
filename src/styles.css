@@ -108,6 +108,8 @@ body {
     --g-color-text-link-visited: var(--g-color-private-purple-700-solid);
     --g-color-text-link-visited-hover: var(--g-color-private-purple-850-solid);
     --g-color-base-background: rgb(34 29 34);
+    /* --g-color-base-float: var(--g-color-base-selection);
+    --g-color-base-float-hover: var(--g-color-base-selection-hover); */
     --g-color-base-brand: var(--g-color-private-brand-550-solid);
     --g-color-base-brand-hover: var(--g-color-private-brand-650-solid);
     --g-color-base-selection: var(--g-color-private-brand-150);

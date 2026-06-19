@@ -1,0 +1,157 @@
+.root {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 240px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.doctorBlock {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.doctorMeta {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.shiftCard {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 16px 20px;
+    min-width: 240px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.statCard {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px 20px;
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.slotList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.slotCard {
+    display: grid;
+    grid-template-columns: 160px 1fr auto;
+    align-items: center;
+    gap: 24px;
+    padding: 16px 20px;
+    transition: border-color 0.15s ease;
+}
+
+.slotCard:hover {
+    border-color: var(--g-color-line-brand);
+}
+
+.slotTime {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--g-color-text-primary);
+}
+
+.slotPatient {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    min-width: 0;
+}
+
+.patientMeta {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.patientRow {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--g-color-text-secondary);
+}
+
+.reason {
+    margin-top: 2px;
+}
+
+.slotFooter {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+@media (max-width: 960px) {
+    .stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .slotCard {
+        grid-template-columns: 1fr;
+        align-items: flex-start;
+    }
+
+    .slotFooter {
+        align-items: flex-start;
+    }
+
+    .actions {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 540px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .shiftCard {
+        width: 100%;
+    }
+}

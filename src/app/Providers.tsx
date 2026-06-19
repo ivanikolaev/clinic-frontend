@@ -14,7 +14,7 @@ const toaster = new Toaster();
 export const Providers = ({ children }: PropsWithChildren) => {
     return (
         <StoreProvider store={store}>
-            <ThemeProvider theme="light">
+            <ThemeProvider theme="dark" lang="ru">
                 <ToasterProvider toaster={toaster}>
                     {children}
                     <ToasterComponent />
